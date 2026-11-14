@@ -28,7 +28,7 @@ export const footerColumns: FooterColumn[] = [
   {
     heading: "Legal",
     links: [
-      { label: "Privacy", href: "/privacy" },
+      { label: "Privacy Policy", href: "/privacy" },
       { label: "Terms", href: "/terms" },
     ],
   },
