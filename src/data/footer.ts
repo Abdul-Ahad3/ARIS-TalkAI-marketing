@@ -44,5 +44,3 @@ export const socialLinks: SocialLink[] = [
   { label: "LinkedIn", href: "#",  },
   { label: "Instagram", href: "#", },
 ];
-
-export const partnershipNote = "In partnership with MHTechFusion";
