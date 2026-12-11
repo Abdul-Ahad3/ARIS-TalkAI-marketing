@@ -1,8 +1,5 @@
-import Link from "next/link";
 import { Container } from "@/components/ui/Container";
 import { Button } from "@/components/ui/Button";
-import { AnimatedLangDisplay } from "@/components/ui/AnimatedLangDisplay";
-import { Badge } from "@/components/ui/Badge";
 import { HeroProductWidget } from "./HeroProductWidget";
 
 import { cn } from "@/lib/utils";
@@ -12,21 +9,6 @@ const heroStats = [
   { label: "Live app latency", value: "1.0–2.3 s", mono: true },
   { label: "Available now", value: "EN ⇄ FR", mono: true },
 ];
-
-function Wave() {
-  const bars = [40, 70, 100, 55, 90, 60, 45];
-  return (
-    <span className="inline-flex h-[18px] items-end gap-[3px]">
-      {bars.map((height, i) => (
-        <span
-          key={i}
-          className="w-[3px] animate-wave-bar rounded-sm bg-teal-500"
-          style={{ height: `${height}%`, animationDelay: `${i * 0.15}s` }}
-        />
-      ))}
-    </span>
-  );
-}
 
 export function Hero() {
   return (

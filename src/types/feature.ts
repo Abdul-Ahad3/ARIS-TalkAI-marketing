@@ -1,10 +1,4 @@
-import type { iconCard, simpleCard } from "@/types/card";
-
-export interface FeatureGroup {
-  id: string;
-  label: string;
-  features: iconCard[];
-}
+import type { simpleCard } from "@/types/card";
 
 export interface simpleFeatureGroup {
   eyebrow: string;
